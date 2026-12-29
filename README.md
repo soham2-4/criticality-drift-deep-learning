@@ -141,5 +141,4 @@ If you use this code, please cite
 
 ## Contact
 
-Soham Choudhuri, Atria Centre of Excellence in AI & Decentralized Technologies, Atria University
-Jagannath Mondal, Tata Institute of Fundamental Research, Hyderabad (jmondal@tifrh.res.in)
+Soham Choudhuri, Atria Centre of Excellence in AI & Decentralized Technologies, Atria University(choudhurisoham@gmail.com)
